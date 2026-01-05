@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS todos (
+  id SERIAL PRIMARY KEY,
+  title TEXT NOT NULL,
+  description TEXT,
+  done BOOLEAN NOT NULL DEFAULT FALSE
+);
+

@@ -1,0 +1,17 @@
+﻿# Env & secrets
+.env
+secrets/db_password
+
+# Docker / logs
+*.log
+
+# Node
+node_modules/
+
+# Python
+__pycache__/
+*.pyc
+
+# OS / IDE
+.vscode/
+.DS_Store
